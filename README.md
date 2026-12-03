@@ -26,13 +26,13 @@ is. Field Dex turns a week of community sightings into a deck: the dove on your 
 someone caught on a leaf down the road might be one of a few hundred ever logged on Earth. That one goes first.
 
 <!-- daily-dex:start -->
-### Today's rarest find near Evansville, IN · 2026-11-24
+### Today's rarest find near Evansville, IN · 2026-12-02
 
-<a href="https://www.inaturalist.org/taxa/5206"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/185927970/medium.jpg" width="280" alt="Photo of Red-shouldered Hawk (Buteo lineatus)" /></a>
+<a href="https://www.inaturalist.org/taxa/714685"><img src="https://inaturalist-open-data.s3.amazonaws.com/photos/256470447/medium.jpg" width="280" alt="Photo of Tubakia suttoniana (Tubakia suttoniana)" /></a>
 
-**Red-shouldered Hawk** (*Buteo lineatus*) · **Common** · seen 1× today, 1 of 182,388 ever logged · [iNaturalist page](https://www.inaturalist.org/taxa/5206)
+**Tubakia suttoniana** (*Tubakia suttoniana*) · **Rare** · seen 1× today, 1 of 2,132 ever logged · [iNaturalist page](https://www.inaturalist.org/taxa/714685)
 
-<sub>Photo: (c) spinomaly, some rights reserved (CC BY-NC). Updated every evening by a GitHub Action: it asks iNaturalist for every species logged
+<sub>Photo: (c) Robert M Hallock, some rights reserved (CC BY), uploaded by Robert M Hallock. Updated every evening by a GitHub Action: it asks iNaturalist for every species logged
 within 10 km of Evansville that day and keeps the one with the fewest observations worldwide. Every day's pick is logged in
 <a href="docs/daily-dex.csv">docs/daily-dex.csv</a>.</sub>
 <!-- daily-dex:end -->
